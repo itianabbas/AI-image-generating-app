@@ -1,0 +1,5 @@
+{
+  "name": "AI Portrait Generator",
+  "description": "An application that uses a reference photo and a text prompt to generate a new, cinematic, hyper-realistic portrait using the Gemini API.",
+  "requestFramePermissions": []
+}
